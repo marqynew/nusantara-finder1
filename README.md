@@ -1,6 +1,6 @@
-# NUSANTARA FINDER 
+# NUSANTARA FINDER
 
-This project is a search engine designed to help users explore domestic travel destinations. The engine enables users to search for destinations based on specific criteria, such as location, type of destination (e.g., beach, mountain, historical), and other relevant filters.
+This project is a search engine designed to help users explore Indonesian's travel destinations. The engine enables users to search for destinations based on specific criteria, such as location, type of destination (e.g., beach, mountain, historical), and other relevant filters.
 
 ## Features
 
@@ -24,27 +24,30 @@ Before you can run this project, you will need to install the following:
 
 1. **Python** (Version 3.6 or above)
 2. **Flask**: Install Flask by running the command:
-    ```bash
-    pip install flask
-    ```
-3. **SQLite**: Install SQLite if you haven't already, though SQLite comes pre-installed with Python.
+   ```bash
+   pip install -r requirements.txt
+   ```
+   <!-- 3. **SQLite**: Install SQLite if you haven't already, though SQLite comes pre-installed with Python. -->
 
 ### Setup Instructions
 
 1. Clone the repository to your local machine:
-    ```bash
-    git clone https://github.com/yourusername/domestic-destination-search-engine.git
-    ```
+
+   ```bash
+   git clone https://github.com/marqynew/nusantara-finder1.git
+   ```
 
 2. Navigate to the project directory:
-    ```bash
-    cd domestic-destination-search-engine
-    ```
+
+   ```bash
+   cd app
+   ```
 
 3. Run the application:
-    ```bash
-    python app.py
-    ```
+
+   ```bash
+   python app.py
+   ```
 
 4. Open your browser and visit `http://127.0.0.1:5000/` to access the search engine.
 
@@ -79,13 +82,13 @@ Feel free to fork the project and submit pull requests. Contributions are welcom
 4. Push the changes to your forked repository
 5. Open a pull request with a description of your changes
 
-## License
+<!-- ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. -->
 
 ## Contact
 
-For questions or further details, feel free to contact me at: 
-- Email: [raza.a22@mhs.usk.ac.id@gmail.com](mailto:your.email@example.com)
-- GitHub: [https://github.com/razaaadzani](https://github.com/yourusername)
+For questions or further details, feel free to contact me at:
 
+- Email: [willy.ja@mhs.usk.ac.id](mailto:willy.ja@mhs.usk.ac.id)
+- GitHub: [Ammar Qurthuby](https://github.com/marqynew) Or [Willy Jonathan Arsyad](https://github.com/Giant77)
